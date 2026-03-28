@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralphthon — Scan to Sign</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif;
+            background: #000;
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            padding: 40px;
+        }
+        .card {
+            max-width: 600px;
+            width: 100%;
+        }
+        h1 {
+            font-size: 48px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+        .subtitle {
+            font-size: 20px;
+            color: #aaa;
+            margin-bottom: 48px;
+            font-weight: 400;
+        }
+        .qr-container {
+            background: white;
+            border-radius: 24px;
+            padding: 32px;
+            display: inline-block;
+            margin-bottom: 48px;
+            box-shadow: 0 20px 60px rgba(255,255,255,0.1);
+        }
+        .qr-container img {
+            width: 320px;
+            height: 320px;
+            display: block;
+        }
+        .instruction {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .detail {
+            font-size: 16px;
+            color: #888;
+            line-height: 1.6;
+        }
+        .arrow {
+            font-size: 48px;
+            margin-bottom: 16px;
+            animation: bounce 2s infinite;
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        @media print {
+            body { background: white; color: black; }
+            .subtitle { color: #666; }
+            .detail { color: #666; }
+            .qr-container { box-shadow: none; border: 2px solid #000; }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Ralphthon</h1>
+        <div class="subtitle">Release of Liability & NDA</div>
+        <div class="arrow">📱</div>
+        <div class="qr-container">
+            <img src="qr.jpg" alt="QR Code — Scan to sign waiver">
+        </div>
+        <div class="instruction">Scan to read & agree</div>
+        <div class="detail">
+            Please scan the QR code above to review and accept<br>
+            the Release of Liability and Visitor NDA before entering.
+        </div>
+    </div>
+</body>
+</html>
